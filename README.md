@@ -1,29 +1,4 @@
 # ParkOps — cumulative individual project starter
-
-## Project route amendment - 18 September 2026
-
-Choose ONE individual project route: the supplied ParkOps scenario, or an instructor-approved
-client project with an equivalent written mapping of every required behaviour and acceptance case.
-No client is required and a client route earns no extra marks. ParkOps work remains valid.
-For ParkOps, use this fixture and the technical briefs directly. For the client route, the approved
-mapping replaces domain-specific names, fixtures and business rules while preserving the common
-Java 21, JUnit Jupiter 6.0.3, supervised-agent, testing, timing and approval requirements.
-
-Read [PROJECT_AMENDMENT_2026-09-18.md](PROJECT_AMENDMENT_2026-09-18.md) before implementation.
-It contains the full published route amendment, approval process and the D1 booking clarification.
-Project deadlines are D1: 13 October 2026, 23:59 (10%); D2: 6 November 2026, 23:59 (10%);
-D3: 30 November 2026, 23:59 (15%), all Toronto time. Total: 35%.
-
-Release: 2026-09-15. Read the matching Student Brief before editing.
-This is an exercise starter. A clean compile does not mean the exercise is solved.
-The public checks are expected to fail initially. Preserve them and add your own tests.
-All data is synthetic. No personal paid AI account or model service is needed for the labs.
-
-## First run
-
-Extract the whole ZIP. Open its starter folder, containing this README and src/Main.java.
-Use JDK 21. Check java -version and javac -version.
-
 macOS/Linux (or Git Bash on Windows):
 
     bash run.sh compile
