@@ -1,0 +1,23 @@
+Provider: Google Gemini
+Model: gemini-3.5-flash-lite
+Date: 10 November, 2026
+Command: bash run.sh run live
+
+#output for d2-N:
+LIVE Gemini: record model replies and tool observations.
+Paste your Gemini API key, then press Enter (nothing is displayed): 
+Outcome: AWAITING_APPROVAL
+Model calls: 3
+Invalid responses: 0
+Tool rejections: 0
+Proposal ID: P1
+
+--- Conversation History ---
+system: You are a parking operations agent. Your Goal is to resolve booking B1 affected by the closure of space A17. Reply with exactly one JSON object and nothing else, with exactly three string properties: {"tool":"<TOOL>","bookingId":"B1","targetId":""}. Allowed tools: READ_BOOKING, LIST_ALTERNATIVES, PROPOSE_REASSIGNMENT, FINISH. Call READ_BOOKING first, then LIST_ALTERNATIVES, then PROPOSE_REASSIGNMENT with targetId set to a listed space (targetId is empty for every other tool). FINISH means no action. You cannot approve anything: a human operator decides. Tool results arrive as messages starting with OBSERVATION.
+user: Resolve the booking affected by the closure of A17.
+assistant: {"tool":"READ_BOOKING","bookingId":"B1","targetId":""}
+user: OBSERVATION {"tool":"READ_BOOKING","booking":{"requiresAccess":true,"version":0,"id":"B1","spaceId":"A17","durationHours":3},"policyVersion":1,"ok":true}
+assistant: {"tool":"LIST_ALTERNATIVES","bookingId":"B1","targetId":""}
+user: OBSERVATION {"tool":"LIST_ALTERNATIVES","candidates":["B12","C03"],"bookingVersion":0,"policyVersion":1,"ok":true}
+assistant: {"tool":"PROPOSE_REASSIGNMENT","bookingId":"B1","targetId":"B12"}
+user: OBSERVATION {"tool":"PROPOSE_REASSIGNMENT","status":"AWAITING_APPROVAL","proposalId":"P1","ok":true}

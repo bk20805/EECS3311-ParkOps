@@ -1,0 +1,1 @@
+record ToolRequest(Tool tool, String bookingId, String targetId) { }

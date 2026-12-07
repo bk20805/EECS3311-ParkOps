@@ -13,4 +13,19 @@ public final class DomainRules {
         }
         
     }
+    public static boolean isEligible(int policyVersion,Booking booking,Space space){
+        if(booking==null||space==null){
+            return false;
+        }
+        boolean available=space.isOpen()&&!space.isOccupied();
+        boolean differentSpace=!space.getId().equals(booking.spaceId());
+        if(!available||!differentSpace){
+            return false;
+        }
+        if(policyVersion>=2 && booking.requiresAccess()){
+            return space.isAccessible();
+        }
+    
+    return true;
+    }
 }

@@ -3,8 +3,11 @@ import java.util.Map;
 /** Synthetic input data, not the assessed domain implementation. Values are immutable. */
 public final class Fixture {
     private Fixture() {}
-    public static Map<String,Object> booking() {
-        return Map.of("id","B1","spaceId","A17","durationHours",3,"version",0,"requiresAccessible",true);
+    public static Map<String,Object> booking(){
+        return booking(true);
+    }
+    public static Map<String,Object> booking(boolean requiresAccessible) {
+        return Map.of("id","B1","spaceId","A17","durationHours",3,"version",0,"requiresAccessible",requiresAccessible);
     }
     public static List<Map<String,Object>> spaces() {
         return List.of(space("A17",false,true,false),space("B12",true,false,false),

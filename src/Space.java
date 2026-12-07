@@ -12,6 +12,7 @@ public final class Space{
         this.occupied=occupied;
         this.accessible=accessible;
     }
+    /*@ pure @*/
     public String getId(){
         return id;
     }

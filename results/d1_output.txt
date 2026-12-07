@@ -1,3 +1,13 @@
+D1:
+Execution Date: 13 October, 2026
+
+Environment:
+Operating System:Rocky Linux 10.2 (Red Quartz)
+IDE:Visual Studio Code
+JDK:OpenJDK Temurin 21.0.12.1 LTS
+Java Compiler:javac 21.0.12.1
+Architecture:64-bit
+
 #GIVEN TEST CASES OUTPUT
 Command used: 
 1. bash run.sh compile
